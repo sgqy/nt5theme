@@ -28,5 +28,7 @@ The Release workflow then runs the tests, makes the VSIX file and attaches it to
 
 The job that publishes to the Visual Studio Marketplace is off. To start it, do these steps:
 
-1. Add a Trusted Publishing policy to the publisher `sgqy`. Use the repository `sgqy/nt5theme`, the workflow `release.yml` and no environment.
+1. Add a Trusted Publishing policy to the publisher `sgqy`. Use the repository `sgqy/vscode-nt5theme`, the workflow `release.yml` and no environment.
 2. Set the repository variable `PUBLISH_TO_MARKETPLACE` to `true`.
+
+If you rename the repository or `release.yml`, change the policy too.

@@ -8,7 +8,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/sgqy/nt5theme.git"
+    "url": "https://github.com/sgqy/vscode-nt5theme.git"
   },
   "icon": "media/icon.png",
   "galleryBanner": {

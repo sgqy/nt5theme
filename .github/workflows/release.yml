@@ -2,9 +2,9 @@
 #
 # The job "publish" is off. It runs only if the repository variable
 # PUBLISH_TO_MARKETPLACE is "true". Before you set the variable, add a Trusted
-# Publishing policy to the publisher sgqy: repository sgqy/nt5theme, workflow
-# release.yml, no environment. If you rename this file or add an environment,
-# change the policy too.
+# Publishing policy to the publisher sgqy: repository sgqy/vscode-nt5theme,
+# workflow release.yml, no environment. If you rename the repository or this
+# file, or add an environment, change the policy too.
 name: Release
 on:
   push:
