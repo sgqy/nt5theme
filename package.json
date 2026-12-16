@@ -1,0 +1,39 @@
+{
+  "name": "nt5theme",
+  "displayName": "NT5 Classic",
+  "description": "The Windows Classic look of Windows 2000 and XP for VS Code: colors, pixel-art icons, square panels and square window corners.",
+  "version": "0.1.0",
+  "publisher": "sgqy",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sgqy/nt5theme.git"
+  },
+  "type": "module",
+  "engines": {
+    "vscode": "^1.149.0",
+    "node": ">=24"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "windows classic",
+    "windows xp",
+    "windows 2000",
+    "retro",
+    "pixel art"
+  ],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "preview": "node scripts/preview.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2"
+  }
+}
