@@ -2,6 +2,7 @@
 //
 //   npm run preview                 take the screenshots of all scenes into build/preview/
 //   npm run preview -- menu search  take only these scenes
+//   npm run preview -- --flat       use the flat edges of the panes (nt5theme.paneEdges)
 //   npm run preview -- --open       leave the window open and take no screenshots
 //   npm run preview -- --colors     write the value of every workbench color to build/colors.json
 //
@@ -12,7 +13,7 @@ import { appendFileSync, cpSync, mkdirSync, rmSync, writeFileSync } from 'node:f
 import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { chromium } from 'playwright-core';
-import { CLASSIC_SETTINGS, THEME_SETTINGS } from '../src/classic-settings.ts';
+import { CLASSIC_SETTINGS, PANE_EDGES, THEME_SETTINGS } from '../src/classic-settings.ts';
 
 const root = path.resolve(import.meta.dirname, '..');
 const build = path.join(root, 'build');
@@ -21,6 +22,7 @@ const exe =
   process.env.CODE_EXE ??
   path.join(process.env.LOCALAPPDATA ?? '', 'Programs', 'Microsoft VS Code', 'Code.exe');
 const PORT = 9378;
+const edges = args.includes('--flat') ? 'flat' : 'raised';
 
 const profile = path.join(build, 'profile');
 const workspace = path.join(build, 'sample');
@@ -45,6 +47,8 @@ writeFileSync(
     {
       ...CLASSIC_SETTINGS,
       ...THEME_SETTINGS,
+      ...PANE_EDGES[edges],
+      'nt5theme.paneEdges': edges,
       'security.workspace.trust.enabled': false,
       'telemetry.telemetryLevel': 'off',
       'update.mode': 'none',

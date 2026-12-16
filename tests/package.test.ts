@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
-import { CLASSIC_SETTINGS, THEME_SETTINGS } from '../src/classic-settings.ts';
+import { CLASSIC_SETTINGS, PANE_EDGES, THEME_SETTINGS } from '../src/classic-settings.ts';
 
 const root = path.resolve(import.meta.dirname, '..');
 const read = (file: string) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
@@ -12,6 +12,13 @@ test('the theme settings name the themes of this extension', () => {
   assert.equal(contributes.themes[0].id, THEME_SETTINGS['workbench.colorTheme']);
   assert.equal(contributes.iconThemes[0].id, THEME_SETTINGS['workbench.iconTheme']);
   assert.equal(contributes.productIconThemes[0].id, THEME_SETTINGS['workbench.productIconTheme']);
+});
+
+test('each kind of pane edges has a layout, and all layouts set the same settings', () => {
+  const { enum: kinds } = contributes.configuration.properties['nt5theme.paneEdges'];
+  assert.deepEqual(Object.keys(PANE_EDGES), kinds);
+  // A setting that only one layout sets would stay when the user changes to the other one.
+  assert.deepEqual(Object.keys(PANE_EDGES.raised), Object.keys(PANE_EDGES.flat));
 });
 
 test('the command does not write its own default values', () => {

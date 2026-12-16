@@ -1,5 +1,5 @@
 import * as vscode from 'vscode';
-import { CLASSIC_SETTINGS, THEME_SETTINGS } from './classic-settings.ts';
+import { CLASSIC_SETTINGS, PANE_EDGES, THEME_SETTINGS } from './classic-settings.ts';
 import {
   type Backup,
   planRestore,
@@ -12,6 +12,7 @@ import { loadWindowCorners, type SetCorners } from './window-corners.ts';
 const BACKUP_KEY = 'settingsBackup';
 const OFFERED_KEY = 'classicLookOffered';
 const CORNERS_SETTING = 'nt5theme.windowCorners';
+const EDGES_SETTING = 'nt5theme.paneEdges';
 
 /** A new floating window is not ready when the event for its editor group arrives. */
 const NEW_WINDOW_DELAY_MS = 500;
@@ -29,6 +30,11 @@ export function activate(context: vscode.ExtensionContext): void {
       restorePreviousLook(context),
     ),
     vscode.window.onDidChangeActiveColorTheme(() => offerClassicLook(context)),
+    vscode.workspace.onDidChangeConfiguration((event) => {
+      if (event.affectsConfiguration(EDGES_SETTING)) {
+        void updatePaneEdges(context);
+      }
+    }),
   );
   keepWindowCorners(context);
   void offerClassicLook(context);
@@ -51,10 +57,15 @@ function isThemeActive(): boolean {
 }
 
 // ---- The settings ----
+function paneEdges(): Readonly<Record<string, unknown>> {
+  const value = vscode.workspace.getConfiguration().get(EDGES_SETTING);
+  return value === 'flat' ? PANE_EDGES.flat : PANE_EDGES.raised;
+}
+
 function planClassicLook(context: vscode.ExtensionContext) {
   return planSettings(
     userSettings,
-    { ...THEME_SETTINGS, ...CLASSIC_SETTINGS },
+    { ...THEME_SETTINGS, ...CLASSIC_SETTINGS, ...paneEdges() },
     context.globalState.get<Backup>(BACKUP_KEY, {}),
   );
 }
@@ -74,6 +85,21 @@ async function applyClassicLook(context: vscode.ExtensionContext): Promise<void>
   );
   if (answer === undo) {
     await restorePreviousLook(context);
+  }
+}
+
+/** Change the layout at once, but only for a user who has the classic look. */
+async function updatePaneEdges(context: vscode.ExtensionContext): Promise<void> {
+  const earlier = context.globalState.get<Backup>(BACKUP_KEY);
+  // Each window gets the event, but only one of them must write the settings.
+  if (!earlier || !vscode.window.state.focused) {
+    return;
+  }
+  const { changes, backup } = planSettings(userSettings, paneEdges(), earlier);
+  await context.globalState.update(BACKUP_KEY, backup);
+  const refused = await writeSettings(userSettings, changes);
+  if (refused.length > 0) {
+    void vscode.window.showWarningMessage(`VS Code did not accept: ${refused.join(', ')}.`);
   }
 }
 
@@ -106,7 +132,7 @@ async function offerClassicLook(context: vscode.ExtensionContext): Promise<void>
   await context.globalState.update(OFFERED_KEY, true);
   const apply = 'Apply';
   const answer = await vscode.window.showInformationMessage(
-    `Do you also want the classic icons, square panels, menu bar and scroll bars? This changes ${changes.length} user settings. "NT5 Classic: Restore the Previous Look" puts them back.`,
+    `Do you also want the classic icons, pane edges, menu bar and scroll bars? This changes ${changes.length} user settings. "NT5 Classic: Restore the Previous Look" puts them back.`,
     apply,
     'No',
   );

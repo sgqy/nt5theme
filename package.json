@@ -1,8 +1,8 @@
 {
   "name": "nt5theme",
   "displayName": "NT5 Classic",
-  "description": "The Windows Classic look of Windows 2000 and XP for VS Code: colors, pixel-art icons, square panels and square window corners.",
-  "version": "0.1.0",
+  "description": "The Windows Classic look of Windows 2000 and XP for VS Code: colors, pixel-art icons, raised pane edges and square window corners.",
+  "version": "0.2.0",
   "publisher": "sgqy",
   "license": "MIT",
   "private": true,
@@ -112,6 +112,20 @@
           "default": "square",
           "scope": "application",
           "markdownDescription": "The corners of the VS Code windows while the NT5 Classic color theme is active. This has an effect only on Windows 11."
+        },
+        "nt5theme.paneEdges": {
+          "type": "string",
+          "enum": [
+            "raised",
+            "flat"
+          ],
+          "enumDescriptions": [
+            "Raised bars between the panes, with a light and a dark edge. VS Code then also gives round corners to tabs and to the rows of lists.",
+            "One line between the panes. Tabs and the rows of lists have square corners."
+          ],
+          "default": "raised",
+          "scope": "application",
+          "markdownDescription": "The edges of the side bars, the editor area and the panel. This has an effect only after the command **NT5 Classic: Apply the Classic Look**."
         },
         "editor.scrollbar.verticalHasArrows": {
           "type": "boolean",

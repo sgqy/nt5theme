@@ -46,7 +46,8 @@
     "titleBar.activeForeground": "#ffffff",
     "titleBar.inactiveBackground": "#808080",
     "titleBar.inactiveForeground": "#d4d0c8",
-    "titleBar.border": "#404040",
+    // The lit upper edge of the bars below the caption.
+    "titleBar.border": "#ffffff",
     "menubar.selectionBackground": "#d4d0c8",
     "menubar.selectionForeground": "#000000",
     "menubar.selectionBorder": "#808080",
@@ -155,6 +156,19 @@
     "tree.inactiveIndentGuidesStroke": "#c0c0c0",
     "tree.tableColumnsBorder": "#c0c0c0",
     "tree.tableOddRowsBackground": "#f6f5f3",
+
+    // ---- Edges of the panes in the modern layout (nt5theme.paneEdges: raised)
+    // The light comes from the top left. Each pane has one border color for its four sides, so the
+    // neighbors make the bevel: the white side of the side bar, the face in the gap and the shadow
+    // side of the editor are a raised bar. modernPanel.border is also the border of the editor.
+    "modernUI.shellBackground": "#d4d0c8",
+    "modernUI.inactiveShellBackground": "#d4d0c8",
+    "modernActivityBar.border": "#808080",
+    "modernSideBar.border": "#ffffff",
+    "modernPanel.border": "#808080",
+    "editor.border": "#808080",
+    "surface.border": "#808080",
+    "modernSash.gripForeground": "#808080",
 
     // ---- Activity bar
     "activityBar.background": "#d4d0c8",
@@ -402,11 +416,12 @@
     // ---- Status bar
     "statusBar.background": "#d4d0c8",
     "statusBar.foreground": "#000000",
-    "statusBar.border": "#808080",
+    // The lit upper edge of the bar.
+    "statusBar.border": "#ffffff",
     "statusBar.focusBorder": "#000000",
     "statusBar.noFolderBackground": "#d4d0c8",
     "statusBar.noFolderForeground": "#000000",
-    "statusBar.noFolderBorder": "#808080",
+    "statusBar.noFolderBorder": "#ffffff",
     "statusBar.debuggingBackground": "#d4d0c8",
     "statusBar.debuggingForeground": "#000000",
     "statusBar.debuggingBorder": "#990000",

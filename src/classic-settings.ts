@@ -3,10 +3,7 @@
  * command writes them (extension.ts).
  */
 export const CLASSIC_SETTINGS: Readonly<Record<string, unknown>> = {
-  // The modern layout shows the side bars as floating cards with round corners.
-  'workbench.experimental.modernUI': false,
   'workbench.shadows': false,
-  'workbench.sizeCustomizations': { 'panels.cornerRadius': 0, 'panels.spacing': 0 },
 
   // A caption with the title in it, and a full menu bar.
   'window.titleBarStyle': 'custom',
@@ -36,6 +33,25 @@ export const CLASSIC_SETTINGS: Readonly<Record<string, unknown>> = {
   // The hint has links in a color that cannot be read on the black console.
   'terminal.integrated.initialHint': false,
 };
+
+/**
+ * The settings for the edges of the panes, by the value of `nt5theme.paneEdges`.
+ *
+ * A bevel needs a light line next to a dark line. Only the modern layout has that: it shows each
+ * pane as a card with its own border color and with gaps between the cards. But it also gives
+ * round corners to the tabs and to the rows of lists, and no setting can change that. The earlier
+ * layout has one line between two panes, and square tabs.
+ */
+export const PANE_EDGES = {
+  raised: {
+    'workbench.experimental.modernUI': true,
+    'workbench.sizeCustomizations': { 'panels.cornerRadius': 0, 'panels.spacing': 2 },
+  },
+  flat: {
+    'workbench.experimental.modernUI': false,
+    'workbench.sizeCustomizations': { 'panels.cornerRadius': 0, 'panels.spacing': 0 },
+  },
+} as const;
 
 /** The three themes of this extension, by the setting that selects each of them. */
 export const THEME_SETTINGS = {
