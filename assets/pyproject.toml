@@ -1,0 +1,22 @@
+[project]
+name = "nt5-assets"
+version = "0.1.0"
+description = "Draws the pixel-art icons of NT5 Classic and packs them into icon fonts"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["brotli", "fonttools", "pillow"]
+
+[project.scripts]
+build-icons = "nt5_assets.build:main"
+icon-sheet = "nt5_assets.sheet:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP"]

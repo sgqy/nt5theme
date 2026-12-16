@@ -1,0 +1,2758 @@
+{
+  "fonts": [
+    {
+      "id": "nt5-icons",
+      "src": [
+        {
+          "path": "./nt5-icons.woff2",
+          "format": "woff2"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "id": "nt5-glyphs",
+      "src": [
+        {
+          "path": "./nt5-glyphs.woff2",
+          "format": "woff2"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "id": "nt5-dialogs",
+      "src": [
+        {
+          "path": "./nt5-dialogs.woff2",
+          "format": "woff2"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "id": "nt5-scroll",
+      "src": [
+        {
+          "path": "./nt5-scroll.woff2",
+          "format": "woff2"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "account": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "accounts-view-bar-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "activate-breakpoints": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E087"
+    },
+    "add": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00A"
+    },
+    "add-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00A"
+    },
+    "add-small": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00B"
+    },
+    "agent": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "agent-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "alert": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E015"
+    },
+    "archive": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E032"
+    },
+    "array": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E2"
+    },
+    "arrow-down": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E006"
+    },
+    "arrow-left": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E008"
+    },
+    "arrow-right": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E004"
+    },
+    "arrow-small-down": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E006"
+    },
+    "arrow-small-left": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E008"
+    },
+    "arrow-small-right": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E004"
+    },
+    "arrow-small-up": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E002"
+    },
+    "arrow-up": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E002"
+    },
+    "arrow-up-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E002"
+    },
+    "ask": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "ask-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "azure": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BA"
+    },
+    "beaker": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00A"
+    },
+    "beaker-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00A"
+    },
+    "beaker-stop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00A"
+    },
+    "bell": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A7"
+    },
+    "bell-dot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A8"
+    },
+    "bell-slash": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A9"
+    },
+    "bell-slash-dot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A8"
+    },
+    "book": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B1"
+    },
+    "book-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B1"
+    },
+    "bookmark": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B0"
+    },
+    "bracket": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D7"
+    },
+    "bracket-dot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D7"
+    },
+    "bracket-error": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D7"
+    },
+    "breakpoints-activate": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E087"
+    },
+    "browser": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E056"
+    },
+    "bug": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E073"
+    },
+    "calendar": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09F"
+    },
+    "call-incoming": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E6"
+    },
+    "call-outgoing": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E7"
+    },
+    "callhierarchy-incoming": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E6"
+    },
+    "callhierarchy-outgoing": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E7"
+    },
+    "callstack-view-session": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E073"
+    },
+    "case-sensitive": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0EC"
+    },
+    "chat-sparkle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E011"
+    },
+    "chat-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E011"
+    },
+    "check": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00E"
+    },
+    "check-all": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00F"
+    },
+    "check-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00E"
+    },
+    "checklist": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04D"
+    },
+    "checklist-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04D"
+    },
+    "chevron-down": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E005"
+    },
+    "chevron-down-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E005"
+    },
+    "chevron-left": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E007"
+    },
+    "chevron-left-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E007"
+    },
+    "chevron-right": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E003"
+    },
+    "chevron-right-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E003"
+    },
+    "chevron-up": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E001"
+    },
+    "chevron-up-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E001"
+    },
+    "chip": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CE"
+    },
+    "chrome-close": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E8"
+    },
+    "chrome-maximize": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E9"
+    },
+    "chrome-minimize": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0EB"
+    },
+    "chrome-restore": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0EA"
+    },
+    "circle": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E015"
+    },
+    "circle-filled": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E013"
+    },
+    "circle-filled-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E013"
+    },
+    "circle-large": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E015"
+    },
+    "circle-large-filled": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E016"
+    },
+    "circle-large-outline": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E015"
+    },
+    "circle-outline": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E015"
+    },
+    "circle-slash": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01C"
+    },
+    "circle-slash-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01C"
+    },
+    "circle-small-filled": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E014"
+    },
+    "circle-small-filled-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E014"
+    },
+    "circuit-board": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CE"
+    },
+    "clear-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E050"
+    },
+    "clippy": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E034"
+    },
+    "clock": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "clockface": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "clone": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BB"
+    },
+    "close": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "close-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E051"
+    },
+    "close-compact": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "close-dirty": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E013"
+    },
+    "close-small": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "cloud": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BA"
+    },
+    "cloud-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BA"
+    },
+    "cloud-download": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BB"
+    },
+    "cloud-download-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BB"
+    },
+    "cloud-small": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BA"
+    },
+    "cloud-upload": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BC"
+    },
+    "cloud-upload-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BC"
+    },
+    "collapse-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E049"
+    },
+    "collapse-all-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E049"
+    },
+    "collection": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E028"
+    },
+    "collection-small": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E028"
+    },
+    "color-mode": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C0"
+    },
+    "comment": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "comment-add": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "comment-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "comment-discussion": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E017"
+    },
+    "comment-discussion-quote": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E017"
+    },
+    "comment-discussion-sparkle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E011"
+    },
+    "comment-draft": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "comment-unresolved": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B8"
+    },
+    "comment-unresolved-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B8"
+    },
+    "comments-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E017"
+    },
+    "compare": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "compare-changes": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "compass": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "compass-active": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "compass-dot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "console": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "copilot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "copilot-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "copilot-large": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "copy": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E033"
+    },
+    "coverage": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E065"
+    },
+    "dash": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00C"
+    },
+    "dashboard": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C2"
+    },
+    "database": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09A"
+    },
+    "debug": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E008"
+    },
+    "debug-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E066"
+    },
+    "debug-alt": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E008"
+    },
+    "debug-alt-small": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E008"
+    },
+    "debug-breakpoint": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E074"
+    },
+    "debug-breakpoint-conditional": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E077"
+    },
+    "debug-breakpoint-conditional-disabled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E078"
+    },
+    "debug-breakpoint-conditional-unverified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E079"
+    },
+    "debug-breakpoint-data": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E07D"
+    },
+    "debug-breakpoint-data-disabled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E07E"
+    },
+    "debug-breakpoint-data-unverified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E07F"
+    },
+    "debug-breakpoint-disabled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E075"
+    },
+    "debug-breakpoint-function": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E07A"
+    },
+    "debug-breakpoint-function-disabled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E07B"
+    },
+    "debug-breakpoint-function-unverified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E07C"
+    },
+    "debug-breakpoint-log": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E080"
+    },
+    "debug-breakpoint-log-disabled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E081"
+    },
+    "debug-breakpoint-log-unverified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E082"
+    },
+    "debug-breakpoint-pending": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E083"
+    },
+    "debug-breakpoint-unsupported": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01C"
+    },
+    "debug-breakpoint-unverified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E076"
+    },
+    "debug-connected": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06C"
+    },
+    "debug-connected-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06C"
+    },
+    "debug-console": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E014"
+    },
+    "debug-console-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E014"
+    },
+    "debug-continue": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E067"
+    },
+    "debug-continue-small": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E067"
+    },
+    "debug-coverage": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E088"
+    },
+    "debug-disconnect": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06B"
+    },
+    "debug-disconnect-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06B"
+    },
+    "debug-hint": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E084"
+    },
+    "debug-line-by-line": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E072"
+    },
+    "debug-pause": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E069"
+    },
+    "debug-rerun": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "debug-restart": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "debug-restart-frame": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E071"
+    },
+    "debug-reverse-continue": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E068"
+    },
+    "debug-run": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "debug-stackframe": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E085"
+    },
+    "debug-stackframe-active": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E086"
+    },
+    "debug-stackframe-dot": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E014"
+    },
+    "debug-stackframe-focused": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E086"
+    },
+    "debug-start": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "debug-step-back": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E070"
+    },
+    "debug-step-into": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06E"
+    },
+    "debug-step-out": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06F"
+    },
+    "debug-step-over": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06D"
+    },
+    "debug-stop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06A"
+    },
+    "default-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E054"
+    },
+    "desktop-download": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BB"
+    },
+    "developer-tools": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CC"
+    },
+    "device-camera": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09D"
+    },
+    "device-camera-video": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "device-desktop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "device-mobile": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09C"
+    },
+    "dialog-close": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "dialog-error": {
+      "fontId": "nt5-dialogs",
+      "fontCharacter": "\\E001"
+    },
+    "dialog-info": {
+      "fontId": "nt5-dialogs",
+      "fontCharacter": "\\E003"
+    },
+    "dialog-warning": {
+      "fontId": "nt5-dialogs",
+      "fontCharacter": "\\E002"
+    },
+    "diff": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "diff-added": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E092"
+    },
+    "diff-ignored": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E096"
+    },
+    "diff-modified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E094"
+    },
+    "diff-multiple": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "diff-removed": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E093"
+    },
+    "diff-renamed": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E095"
+    },
+    "diff-sidebyside": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "diff-single": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "discard": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E047"
+    },
+    "download": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BB"
+    },
+    "drop-down-button": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E005"
+    },
+    "edit": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E038"
+    },
+    "edit-code": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E038"
+    },
+    "edit-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E038"
+    },
+    "edit-session": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E039"
+    },
+    "edit-sparkle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E039"
+    },
+    "editor-layout": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E060"
+    },
+    "ellipsis": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E010"
+    },
+    "empty-window": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E054"
+    },
+    "error": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E018"
+    },
+    "error-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E018"
+    },
+    "expand-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04A"
+    },
+    "explorer-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E001"
+    },
+    "export": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08F"
+    },
+    "extension-restart-required": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "extension-workspace-trust": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A5"
+    },
+    "extensions": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E009"
+    },
+    "extensions-install-count": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BB"
+    },
+    "extensions-large": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E009"
+    },
+    "extensions-pre-release": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CF"
+    },
+    "extensions-private": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A2"
+    },
+    "extensions-rating": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AC"
+    },
+    "extensions-sponsor": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AF"
+    },
+    "extensions-star-empty": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AC"
+    },
+    "extensions-star-full": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AB"
+    },
+    "extensions-star-half": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AD"
+    },
+    "extensions-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E009"
+    },
+    "eye": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A0"
+    },
+    "eye-closed": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A1"
+    },
+    "eye-unwatch": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A0"
+    },
+    "eye-watch": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A0"
+    },
+    "feedback": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "file": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E025"
+    },
+    "file-add": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E026"
+    },
+    "file-binary": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02F"
+    },
+    "file-code": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02E"
+    },
+    "file-directory": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E028"
+    },
+    "file-directory-create": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E027"
+    },
+    "file-media": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E030"
+    },
+    "file-media-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E030"
+    },
+    "file-pdf": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E031"
+    },
+    "file-submodule": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02D"
+    },
+    "file-symlink-directory": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02D"
+    },
+    "file-symlink-file": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02C"
+    },
+    "file-text": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E025"
+    },
+    "file-zip": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E032"
+    },
+    "files": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E001"
+    },
+    "filter": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04E"
+    },
+    "filter-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04F"
+    },
+    "flame": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BE"
+    },
+    "fold-horizontal": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "fold-horizontal-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "folder": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E028"
+    },
+    "folder-active": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E029"
+    },
+    "folder-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E028"
+    },
+    "folder-library": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02A"
+    },
+    "folder-opened": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E029"
+    },
+    "folder-opened-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E029"
+    },
+    "gear": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00F"
+    },
+    "gear-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00F"
+    },
+    "gist-fork": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08E"
+    },
+    "gist-new": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00A"
+    },
+    "gist-private": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A2"
+    },
+    "git-branch": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E003"
+    },
+    "git-branch-changes": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E004"
+    },
+    "git-branch-checkout": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E007"
+    },
+    "git-branch-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E003"
+    },
+    "git-branch-conflicts": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E006"
+    },
+    "git-branch-create": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E003"
+    },
+    "git-branch-delete": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E003"
+    },
+    "git-branch-staged-changes": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E005"
+    },
+    "git-commit": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E089"
+    },
+    "git-compare": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08C"
+    },
+    "git-fetch": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E090"
+    },
+    "git-fork-private": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A2"
+    },
+    "git-merge": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08A"
+    },
+    "git-pull-request": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08B"
+    },
+    "git-pull-request-abandoned": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08B"
+    },
+    "git-pull-request-assignee": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "git-pull-request-create": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08B"
+    },
+    "git-pull-request-done": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08B"
+    },
+    "git-pull-request-draft": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08B"
+    },
+    "git-pull-request-go-to-changes": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08B"
+    },
+    "git-pull-request-label": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B3"
+    },
+    "git-stash": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E091"
+    },
+    "git-stash-apply": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08F"
+    },
+    "git-stash-pop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E090"
+    },
+    "github": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CB"
+    },
+    "github-alt": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CB"
+    },
+    "github-inverted": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CB"
+    },
+    "globe": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E097"
+    },
+    "go-to-editing-session": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E025"
+    },
+    "go-to-file": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03B"
+    },
+    "go-to-search": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03D"
+    },
+    "graph": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C2"
+    },
+    "graph-line": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C3"
+    },
+    "graph-scatter": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C3"
+    },
+    "heart": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AE"
+    },
+    "heart-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AF"
+    },
+    "history": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "home": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AA"
+    },
+    "hubot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "inbox": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E091"
+    },
+    "info": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E019"
+    },
+    "insert": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E090"
+    },
+    "inspect": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CC"
+    },
+    "issue-closed": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "issue-opened": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E019"
+    },
+    "issue-reporter": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B9"
+    },
+    "json": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D7"
+    },
+    "kebab-horizontal": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E010"
+    },
+    "kebab-vertical": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E011"
+    },
+    "key": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A4"
+    },
+    "keybindings-editor-label-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C1"
+    },
+    "keybindings-record-keys": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C1"
+    },
+    "keyboard": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C1"
+    },
+    "law": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C6"
+    },
+    "layers": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CF"
+    },
+    "layers-active": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CF"
+    },
+    "layers-dot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CF"
+    },
+    "layout": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E060"
+    },
+    "layout-menubar": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E054"
+    },
+    "layout-panel": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05E"
+    },
+    "layout-panel-dock": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05E"
+    },
+    "layout-panel-off": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05F"
+    },
+    "layout-sidebar-left": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05A"
+    },
+    "layout-sidebar-left-dock": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05A"
+    },
+    "layout-sidebar-left-off": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05B"
+    },
+    "layout-sidebar-right": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05C"
+    },
+    "layout-sidebar-right-dock": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05C"
+    },
+    "layout-sidebar-right-off": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E05D"
+    },
+    "library": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B1"
+    },
+    "library-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B1"
+    },
+    "light-bulb": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01F"
+    },
+    "lightbulb": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01F"
+    },
+    "lightbulb-autofix": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E020"
+    },
+    "lightbulb-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01F"
+    },
+    "lightbulb-empty": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01F"
+    },
+    "lightbulb-sparkle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E021"
+    },
+    "lightbulb-sparkle-autofix": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E021"
+    },
+    "link-external": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E057"
+    },
+    "list-filter": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04E"
+    },
+    "list-flat": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04C"
+    },
+    "list-ordered": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04C"
+    },
+    "list-selection": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04C"
+    },
+    "list-tree": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04B"
+    },
+    "list-unordered": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04C"
+    },
+    "live-share": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00D"
+    },
+    "loading": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "loading-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "lock": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A2"
+    },
+    "lock-small": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A2"
+    },
+    "logo-github": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CB"
+    },
+    "mail": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B6"
+    },
+    "mail-read": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B6"
+    },
+    "map": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "map-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "map-horizontal": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "map-horizontal-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CD"
+    },
+    "mark-github": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CB"
+    },
+    "markers-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E015"
+    },
+    "mcp": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "mcp-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "megaphone": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B9"
+    },
+    "menu": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E012"
+    },
+    "menu-selection": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00E"
+    },
+    "menu-submenu": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E003"
+    },
+    "menubar-more": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E010"
+    },
+    "merge": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08A"
+    },
+    "merge-into": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08A"
+    },
+    "mic": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C8"
+    },
+    "mic-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C8"
+    },
+    "mic-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C8"
+    },
+    "microscope": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00A"
+    },
+    "mirror-private": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A2"
+    },
+    "more": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E010"
+    },
+    "multiple-windows": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E055"
+    },
+    "new-collection": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E027"
+    },
+    "new-file": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E026"
+    },
+    "new-folder": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E027"
+    },
+    "new-session": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E039"
+    },
+    "note": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E025"
+    },
+    "notebook": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B2"
+    },
+    "notebook-copy": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E033"
+    },
+    "notebook-execute": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "notebook-kernel-select": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "notebook-revert": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E047"
+    },
+    "notebook-stop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06A"
+    },
+    "notebook-template": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B2"
+    },
+    "notifications-configure-bell": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A7"
+    },
+    "notifications-do-not-disturb": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A9"
+    },
+    "octoface": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CB"
+    },
+    "open-editors-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03C"
+    },
+    "open-in-window": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E055"
+    },
+    "open-preview": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03C"
+    },
+    "organization": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00D"
+    },
+    "organization-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00D"
+    },
+    "organization-outline": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00D"
+    },
+    "outline-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D4"
+    },
+    "output": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E013"
+    },
+    "output-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E013"
+    },
+    "package": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E032"
+    },
+    "paintcan": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C0"
+    },
+    "pass": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "pass-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "pass-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "pass-filled-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "pencil": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E038"
+    },
+    "person": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "person-add": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00E"
+    },
+    "person-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "person-follow": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "person-outline": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00C"
+    },
+    "pie-chart": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C4"
+    },
+    "pin": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B4"
+    },
+    "pinned": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B5"
+    },
+    "pinned-dirty": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B5"
+    },
+    "play": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "play-circle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01E"
+    },
+    "plug": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E016"
+    },
+    "plus": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00A"
+    },
+    "ports-forward": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E097"
+    },
+    "ports-label-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B3"
+    },
+    "ports-open-browser-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E056"
+    },
+    "ports-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E016"
+    },
+    "preferences-editor-label-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E010"
+    },
+    "preferences-open-settings": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03B"
+    },
+    "preserve-case": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0EF"
+    },
+    "preview": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03C"
+    },
+    "primitive-dot": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E013"
+    },
+    "primitive-square": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06A"
+    },
+    "process-explorer-editor-label-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "project": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02A"
+    },
+    "project-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02A"
+    },
+    "pulse": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C3"
+    },
+    "question": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01A"
+    },
+    "quick-input-back": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E008"
+    },
+    "record-keys": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C1"
+    },
+    "record-keys-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C1"
+    },
+    "redo": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E048"
+    },
+    "references": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E5"
+    },
+    "refresh": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "refresh-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "regex": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0EE"
+    },
+    "remote": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E098"
+    },
+    "remote-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E098"
+    },
+    "remote-explorer": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00B"
+    },
+    "remote-explorer-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00B"
+    },
+    "remove": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00C"
+    },
+    "remove-close": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "remove-small": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E00D"
+    },
+    "rename": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E038"
+    },
+    "repl": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "replace": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E043"
+    },
+    "replace-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E044"
+    },
+    "repo": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-clone": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-create": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-delete": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-fetch": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E090"
+    },
+    "repo-forked": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08E"
+    },
+    "repo-forked-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08E"
+    },
+    "repo-pinned": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-pull": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E090"
+    },
+    "repo-push": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08F"
+    },
+    "repo-selected": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E08D"
+    },
+    "repo-sync": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "report": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B9"
+    },
+    "report-question": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01A"
+    },
+    "review-comment-thread": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "robot": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CA"
+    },
+    "rocket": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BE"
+    },
+    "rocket-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BE"
+    },
+    "root-folder": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02A"
+    },
+    "root-folder-opened": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E02B"
+    },
+    "run": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "run-above": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E063"
+    },
+    "run-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E062"
+    },
+    "run-all-coverage": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E062"
+    },
+    "run-below": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E064"
+    },
+    "run-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "run-coverage": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E065"
+    },
+    "run-errors": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E065"
+    },
+    "run-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E008"
+    },
+    "run-with-deps": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E065"
+    },
+    "save": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E035"
+    },
+    "save-all": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E036"
+    },
+    "save-as": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E037"
+    },
+    "screen-cut": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09D"
+    },
+    "screen-full": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E058"
+    },
+    "screen-normal": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E059"
+    },
+    "scrollbar-button-down": {
+      "fontId": "nt5-scroll",
+      "fontCharacter": "\\E002"
+    },
+    "scrollbar-button-left": {
+      "fontId": "nt5-scroll",
+      "fontCharacter": "\\E003"
+    },
+    "scrollbar-button-right": {
+      "fontId": "nt5-scroll",
+      "fontCharacter": "\\E004"
+    },
+    "scrollbar-button-up": {
+      "fontId": "nt5-scroll",
+      "fontCharacter": "\\E001"
+    },
+    "search": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03E"
+    },
+    "search-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03E"
+    },
+    "search-details-go": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03D"
+    },
+    "search-fuzzy": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03E"
+    },
+    "search-large": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E002"
+    },
+    "search-save": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03E"
+    },
+    "search-sparkle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E040"
+    },
+    "search-stop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03F"
+    },
+    "search-view": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E002"
+    },
+    "search-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E002"
+    },
+    "selection": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04C"
+    },
+    "send": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C9"
+    },
+    "server": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "server-environment": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "server-process": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E099"
+    },
+    "session-in-progress": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "session-in-progress-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "settings": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E010"
+    },
+    "settings-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E010"
+    },
+    "settings-gear": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00F"
+    },
+    "settings-view-bar-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00F"
+    },
+    "share": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E057"
+    },
+    "share-window": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E055"
+    },
+    "shield": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A5"
+    },
+    "shield-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A5"
+    },
+    "source-control": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E003"
+    },
+    "source-control-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E003"
+    },
+    "sparkle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E022"
+    },
+    "sparkle-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E022"
+    },
+    "sparkle-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E022"
+    },
+    "split-horizontal": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E052"
+    },
+    "split-vertical": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E053"
+    },
+    "star": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AC"
+    },
+    "star-add": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AC"
+    },
+    "star-delete": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AB"
+    },
+    "star-empty": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AC"
+    },
+    "star-full": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AB"
+    },
+    "star-half": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0AD"
+    },
+    "stop": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E018"
+    },
+    "stop-circle": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01D"
+    },
+    "survey": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B7"
+    },
+    "symbol-array": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E2"
+    },
+    "symbol-boolean": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E1"
+    },
+    "symbol-class": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D4"
+    },
+    "symbol-color": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C0"
+    },
+    "symbol-color-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C0"
+    },
+    "symbol-constant": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DA"
+    },
+    "symbol-constructor": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D0"
+    },
+    "symbol-customcolor": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C0"
+    },
+    "symbol-customicon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E4"
+    },
+    "symbol-enum": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D8"
+    },
+    "symbol-enum-member": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D9"
+    },
+    "symbol-event": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BD"
+    },
+    "symbol-field": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D1"
+    },
+    "symbol-file": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E025"
+    },
+    "symbol-folder": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E028"
+    },
+    "symbol-function": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D0"
+    },
+    "symbol-interface": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D5"
+    },
+    "symbol-key": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DF"
+    },
+    "symbol-keyword": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DB"
+    },
+    "symbol-method": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D0"
+    },
+    "symbol-method-arrow": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D0"
+    },
+    "symbol-misc": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E4"
+    },
+    "symbol-module": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D6"
+    },
+    "symbol-namespace": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D6"
+    },
+    "symbol-null": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E1"
+    },
+    "symbol-number": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E0"
+    },
+    "symbol-numeric": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E0"
+    },
+    "symbol-object": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D6"
+    },
+    "symbol-operator": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DD"
+    },
+    "symbol-package": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D6"
+    },
+    "symbol-parameter": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E3"
+    },
+    "symbol-property": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BF"
+    },
+    "symbol-reference": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03B"
+    },
+    "symbol-ruler": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DD"
+    },
+    "symbol-snippet": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DC"
+    },
+    "symbol-string": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DE"
+    },
+    "symbol-struct": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04B"
+    },
+    "symbol-structure": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04B"
+    },
+    "symbol-text": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DF"
+    },
+    "symbol-type-parameter": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E3"
+    },
+    "symbol-unit": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0DD"
+    },
+    "symbol-value": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D8"
+    },
+    "symbol-variable": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D2"
+    },
+    "sync": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "sync-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E045"
+    },
+    "sync-ignored": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E046"
+    },
+    "table": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C5"
+    },
+    "tag": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B3"
+    },
+    "tag-add": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B3"
+    },
+    "tag-remove": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B3"
+    },
+    "target": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C7"
+    },
+    "tasklist": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04D"
+    },
+    "terminal": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-bash": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-cmd": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-debian": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-decoration-incomplete": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E015"
+    },
+    "terminal-decoration-mark": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E014"
+    },
+    "terminal-decoration-success": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E013"
+    },
+    "terminal-git-bash": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-linux": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-powershell": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-symbol-argument": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D2"
+    },
+    "terminal-symbol-method": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D0"
+    },
+    "terminal-symbol-module": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D6"
+    },
+    "terminal-symbol-option": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D8"
+    },
+    "terminal-symbol-option-value": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D9"
+    },
+    "terminal-tmux": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-ubuntu": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "terminal-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E012"
+    },
+    "test-results-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04D"
+    },
+    "test-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E00A"
+    },
+    "testing-cancel-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06A"
+    },
+    "testing-coverage": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E088"
+    },
+    "testing-coverage-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E065"
+    },
+    "testing-debug-all-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E088"
+    },
+    "testing-hidden": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A1"
+    },
+    "testing-passed-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "testing-run-all-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E062"
+    },
+    "testing-run-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E061"
+    },
+    "testing-skipped-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06D"
+    },
+    "thinking": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "thinking-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "three-bars": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E012"
+    },
+    "timeline-open": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "timeline-pin": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B4"
+    },
+    "timeline-unpin": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B5"
+    },
+    "timeline-view-icon": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "toolbar-more": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E010"
+    },
+    "tools": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BF"
+    },
+    "tools-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BF"
+    },
+    "trash": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03A"
+    },
+    "trashcan": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E03A"
+    },
+    "tree-filter-clear": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "tree-filter-on-type-off": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04C"
+    },
+    "tree-filter-on-type-on": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E04E"
+    },
+    "tree-item-expanded": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E005"
+    },
+    "tree-item-loading": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E024"
+    },
+    "triangle-down": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E005"
+    },
+    "triangle-left": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E007"
+    },
+    "triangle-right": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E003"
+    },
+    "triangle-up": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E001"
+    },
+    "type-hierarchy": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E5"
+    },
+    "type-hierarchy-sub": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E5"
+    },
+    "type-hierarchy-super": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0E5"
+    },
+    "unlock": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A3"
+    },
+    "unmute": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C8"
+    },
+    "unpin": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0B5"
+    },
+    "variable": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D2"
+    },
+    "variable-group": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0D3"
+    },
+    "verified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "verified-filled": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E01B"
+    },
+    "versions": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0CF"
+    },
+    "vm": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "vm-active": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "vm-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "vm-connect": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E06C"
+    },
+    "vm-outline": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "vm-running": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "vm-small": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09B"
+    },
+    "voice-mode": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C8"
+    },
+    "voice-mode-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0C8"
+    },
+    "wand": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E023"
+    },
+    "warning": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E015"
+    },
+    "warning-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E015"
+    },
+    "watch": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "watermark-new-file": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E026"
+    },
+    "watermark-open-recent": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E09E"
+    },
+    "whitespace": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0F0"
+    },
+    "whole-word": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0ED"
+    },
+    "window": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E054"
+    },
+    "window-active": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E054"
+    },
+    "window-compact": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E054"
+    },
+    "word-wrap": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0F1"
+    },
+    "workspace-trust-banner": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A5"
+    },
+    "workspace-trusted": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A5"
+    },
+    "workspace-unknown": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A6"
+    },
+    "workspace-unspecified": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A6"
+    },
+    "workspace-untrusted": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0A6"
+    },
+    "wrench": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BF"
+    },
+    "wrench-subaction": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BF"
+    },
+    "x": {
+      "fontId": "nt5-glyphs",
+      "fontCharacter": "\\E009"
+    },
+    "zap": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E0BD"
+    },
+    "zoom-in": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E041"
+    },
+    "zoom-out": {
+      "fontId": "nt5-icons",
+      "fontCharacter": "\\E042"
+    }
+  }
+}

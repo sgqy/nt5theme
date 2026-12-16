@@ -1,0 +1,807 @@
+{
+  "fonts": [
+    {
+      "id": "nt5-files",
+      "src": [
+        {
+          "path": "./nt5-files.woff2",
+          "format": "woff2"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal",
+      "size": "16px"
+    }
+  ],
+  "iconDefinitions": {
+    "folder": {
+      "fontCharacter": "\\E001"
+    },
+    "folder-open": {
+      "fontCharacter": "\\E002"
+    },
+    "root-folder": {
+      "fontCharacter": "\\E003"
+    },
+    "root-folder-open": {
+      "fontCharacter": "\\E004"
+    },
+    "file": {
+      "fontCharacter": "\\E005"
+    },
+    "c": {
+      "fontCharacter": "\\E006"
+    },
+    "cpp": {
+      "fontCharacter": "\\E007"
+    },
+    "h": {
+      "fontCharacter": "\\E008"
+    },
+    "csharp": {
+      "fontCharacter": "\\E009"
+    },
+    "fsharp": {
+      "fontCharacter": "\\E00A"
+    },
+    "vb": {
+      "fontCharacter": "\\E00B"
+    },
+    "asm": {
+      "fontCharacter": "\\E00C"
+    },
+    "js": {
+      "fontCharacter": "\\E00D"
+    },
+    "jsx": {
+      "fontCharacter": "\\E00E"
+    },
+    "ts": {
+      "fontCharacter": "\\E00F"
+    },
+    "tsx": {
+      "fontCharacter": "\\E010"
+    },
+    "vue": {
+      "fontCharacter": "\\E011"
+    },
+    "java": {
+      "fontCharacter": "\\E012"
+    },
+    "kotlin": {
+      "fontCharacter": "\\E013"
+    },
+    "scala": {
+      "fontCharacter": "\\E014"
+    },
+    "clojure": {
+      "fontCharacter": "\\E015"
+    },
+    "python": {
+      "fontCharacter": "\\E016"
+    },
+    "ruby": {
+      "fontCharacter": "\\E017"
+    },
+    "php": {
+      "fontCharacter": "\\E018"
+    },
+    "perl": {
+      "fontCharacter": "\\E019"
+    },
+    "go": {
+      "fontCharacter": "\\E01A"
+    },
+    "rust": {
+      "fontCharacter": "\\E01B"
+    },
+    "zig": {
+      "fontCharacter": "\\E01C"
+    },
+    "swift": {
+      "fontCharacter": "\\E01D"
+    },
+    "objc": {
+      "fontCharacter": "\\E01E"
+    },
+    "dart": {
+      "fontCharacter": "\\E01F"
+    },
+    "lua": {
+      "fontCharacter": "\\E020"
+    },
+    "haskell": {
+      "fontCharacter": "\\E021"
+    },
+    "elixir": {
+      "fontCharacter": "\\E022"
+    },
+    "ocaml": {
+      "fontCharacter": "\\E023"
+    },
+    "julia": {
+      "fontCharacter": "\\E024"
+    },
+    "r": {
+      "fontCharacter": "\\E025"
+    },
+    "pascal": {
+      "fontCharacter": "\\E026"
+    },
+    "fortran": {
+      "fontCharacter": "\\E027"
+    },
+    "shader": {
+      "fontCharacter": "\\E028"
+    },
+    "css": {
+      "fontCharacter": "\\E029"
+    },
+    "scss": {
+      "fontCharacter": "\\E02A"
+    },
+    "markdown": {
+      "fontCharacter": "\\E02B"
+    },
+    "yaml": {
+      "fontCharacter": "\\E02C"
+    },
+    "tex": {
+      "fontCharacter": "\\E02D"
+    },
+    "diff": {
+      "fontCharacter": "\\E02E"
+    },
+    "wasm": {
+      "fontCharacter": "\\E02F"
+    },
+    "proto": {
+      "fontCharacter": "\\E030"
+    },
+    "text": {
+      "fontCharacter": "\\E031"
+    },
+    "log": {
+      "fontCharacter": "\\E032"
+    },
+    "json": {
+      "fontCharacter": "\\E033"
+    },
+    "xml": {
+      "fontCharacter": "\\E034"
+    },
+    "html": {
+      "fontCharacter": "\\E035"
+    },
+    "settings": {
+      "fontCharacter": "\\E036"
+    },
+    "batch": {
+      "fontCharacter": "\\E037"
+    },
+    "shell": {
+      "fontCharacter": "\\E038"
+    },
+    "program": {
+      "fontCharacter": "\\E039"
+    },
+    "library": {
+      "fontCharacter": "\\E03A"
+    },
+    "build": {
+      "fontCharacter": "\\E03B"
+    },
+    "docker": {
+      "fontCharacter": "\\E03C"
+    },
+    "git": {
+      "fontCharacter": "\\E03D"
+    },
+    "package": {
+      "fontCharacter": "\\E03E"
+    },
+    "image": {
+      "fontCharacter": "\\E03F"
+    },
+    "icon": {
+      "fontCharacter": "\\E040"
+    },
+    "audio": {
+      "fontCharacter": "\\E041"
+    },
+    "video": {
+      "fontCharacter": "\\E042"
+    },
+    "archive": {
+      "fontCharacter": "\\E043"
+    },
+    "font": {
+      "fontCharacter": "\\E044"
+    },
+    "pdf": {
+      "fontCharacter": "\\E045"
+    },
+    "table": {
+      "fontCharacter": "\\E046"
+    },
+    "document": {
+      "fontCharacter": "\\E047"
+    },
+    "slides": {
+      "fontCharacter": "\\E048"
+    },
+    "database": {
+      "fontCharacter": "\\E049"
+    },
+    "binary": {
+      "fontCharacter": "\\E04A"
+    },
+    "certificate": {
+      "fontCharacter": "\\E04B"
+    },
+    "key": {
+      "fontCharacter": "\\E04C"
+    },
+    "notebook": {
+      "fontCharacter": "\\E04D"
+    },
+    "workspace": {
+      "fontCharacter": "\\E04E"
+    },
+    "test": {
+      "fontCharacter": "\\E04F"
+    }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder-open",
+  "rootFolder": "root-folder",
+  "rootFolderExpanded": "root-folder-open",
+  "fileExtensions": {
+    "7z": "archive",
+    "a": "library",
+    "aac": "audio",
+    "accdb": "database",
+    "adoc": "markdown",
+    "ai": "image",
+    "aif": "audio",
+    "aiff": "audio",
+    "ani": "icon",
+    "ape": "audio",
+    "apk": "archive",
+    "app": "program",
+    "appimage": "program",
+    "asc": "certificate",
+    "asm": "asm",
+    "ass": "video",
+    "astro": "vue",
+    "atom": "xml",
+    "avi": "video",
+    "avif": "image",
+    "awk": "shell",
+    "axaml": "xml",
+    "bak": "database",
+    "bas": "vb",
+    "bash": "shell",
+    "bat": "batch",
+    "bazel": "build",
+    "bib": "tex",
+    "bin": "binary",
+    "blob": "binary",
+    "bmp": "image",
+    "bz2": "archive",
+    "bzl": "build",
+    "c": "c",
+    "c++": "cpp",
+    "cab": "archive",
+    "cake": "csharp",
+    "cc": "cpp",
+    "cer": "certificate",
+    "cfg": "settings",
+    "chm": "document",
+    "cjs": "js",
+    "clj": "clojure",
+    "cljc": "clojure",
+    "cljs": "clojure",
+    "cls": "vb",
+    "cmake": "build",
+    "cmd": "batch",
+    "cnf": "settings",
+    "code-workspace": "workspace",
+    "com": "program",
+    "comp": "shader",
+    "conf": "settings",
+    "config": "xml",
+    "containerfile": "docker",
+    "cpp": "cpp",
+    "cppm": "cpp",
+    "crt": "certificate",
+    "cs": "csharp",
+    "csh": "shell",
+    "cshtml": "html",
+    "csproj": "xml",
+    "csr": "certificate",
+    "css": "css",
+    "csv": "table",
+    "csx": "csharp",
+    "cts": "ts",
+    "cue": "audio",
+    "cur": "icon",
+    "cxx": "cpp",
+    "dart": "dart",
+    "dat": "binary",
+    "db": "database",
+    "dbf": "database",
+    "dds": "image",
+    "deb": "archive",
+    "der": "certificate",
+    "dib": "image",
+    "diff": "diff",
+    "djvu": "pdf",
+    "dll": "library",
+    "dmg": "archive",
+    "dmp": "binary",
+    "doc": "document",
+    "dockerfile": "docker",
+    "docx": "document",
+    "dpk": "pascal",
+    "dpr": "pascal",
+    "drv": "library",
+    "dump": "database",
+    "dylib": "library",
+    "editorconfig": "settings",
+    "edn": "clojure",
+    "ejs": "html",
+    "elf": "program",
+    "emf": "image",
+    "env": "settings",
+    "eot": "font",
+    "eps": "image",
+    "epub": "pdf",
+    "erb": "ruby",
+    "erl": "elixir",
+    "es6": "js",
+    "ex": "elixir",
+    "exe": "program",
+    "exr": "image",
+    "exs": "elixir",
+    "f": "fortran",
+    "f03": "fortran",
+    "f77": "fortran",
+    "f90": "fortran",
+    "f95": "fortran",
+    "fish": "shell",
+    "flac": "audio",
+    "flv": "video",
+    "fnt": "font",
+    "fon": "font",
+    "frag": "shader",
+    "frm": "vb",
+    "fs": "fsharp",
+    "fsi": "fsharp",
+    "fsproj": "xml",
+    "fsx": "fsharp",
+    "fx": "shader",
+    "fxh": "shader",
+    "gemspec": "ruby",
+    "gif": "image",
+    "gitattributes": "git",
+    "gitignore": "git",
+    "gitkeep": "git",
+    "gitmodules": "git",
+    "glsl": "shader",
+    "go": "go",
+    "gpg": "certificate",
+    "gql": "proto",
+    "gradle": "java",
+    "graphql": "proto",
+    "groovy": "java",
+    "gz": "archive",
+    "h": "h",
+    "h++": "h",
+    "hbs": "html",
+    "hdr": "image",
+    "heic": "image",
+    "hex": "binary",
+    "hh": "h",
+    "hlp": "document",
+    "hlsl": "shader",
+    "hpp": "h",
+    "hrl": "elixir",
+    "hs": "haskell",
+    "htm": "html",
+    "html": "html",
+    "hxx": "h",
+    "icns": "icon",
+    "ico": "icon",
+    "idx": "binary",
+    "img": "archive",
+    "inf": "settings",
+    "ini": "settings",
+    "inl": "cpp",
+    "ipp": "cpp",
+    "ipynb": "notebook",
+    "iso": "archive",
+    "ixx": "cpp",
+    "jar": "archive",
+    "java": "java",
+    "jfif": "image",
+    "jl": "julia",
+    "jpe": "image",
+    "jpeg": "image",
+    "jpg": "image",
+    "js": "js",
+    "json": "json",
+    "json5": "json",
+    "jsonc": "json",
+    "jsonl": "json",
+    "jsp": "java",
+    "jsx": "jsx",
+    "jxl": "image",
+    "kdbx": "key",
+    "key": "slides",
+    "ko": "library",
+    "ksh": "shell",
+    "kt": "kotlin",
+    "kts": "kotlin",
+    "latex": "tex",
+    "less": "scss",
+    "lhs": "haskell",
+    "lib": "library",
+    "lock": "settings",
+    "log": "log",
+    "lpr": "pascal",
+    "lua": "lua",
+    "lz": "archive",
+    "lzma": "archive",
+    "m": "objc",
+    "m3u": "audio",
+    "m4a": "audio",
+    "m4v": "video",
+    "mak": "build",
+    "markdown": "markdown",
+    "md": "markdown",
+    "mdb": "database",
+    "mdx": "markdown",
+    "metal": "shader",
+    "mht": "html",
+    "mid": "audio",
+    "midi": "audio",
+    "mjs": "js",
+    "mk": "build",
+    "mkv": "video",
+    "ml": "ocaml",
+    "mli": "ocaml",
+    "mm": "objc",
+    "mov": "video",
+    "mp3": "audio",
+    "mp4": "video",
+    "mpeg": "video",
+    "mpg": "video",
+    "msi": "program",
+    "msix": "program",
+    "mts": "ts",
+    "nasm": "asm",
+    "ndjson": "json",
+    "nfo": "text",
+    "ninja": "build",
+    "node": "library",
+    "nu": "shell",
+    "nupkg": "archive",
+    "o": "library",
+    "obj": "library",
+    "ocx": "library",
+    "odp": "slides",
+    "ods": "table",
+    "odt": "document",
+    "oga": "audio",
+    "ogg": "audio",
+    "opus": "audio",
+    "otf": "font",
+    "out": "program",
+    "p12": "certificate",
+    "pack": "binary",
+    "pak": "binary",
+    "par2": "archive",
+    "parquet": "table",
+    "pas": "pascal",
+    "patch": "diff",
+    "pcss": "css",
+    "pdb": "library",
+    "pdf": "pdf",
+    "pem": "certificate",
+    "pfx": "certificate",
+    "php": "php",
+    "phtml": "php",
+    "pl": "perl",
+    "plist": "xml",
+    "pm": "perl",
+    "png": "image",
+    "pod": "perl",
+    "ppk": "key",
+    "ppt": "slides",
+    "pptx": "slides",
+    "properties": "settings",
+    "props": "xml",
+    "proto": "proto",
+    "ps": "pdf",
+    "ps1": "shell",
+    "psd": "image",
+    "psd1": "shell",
+    "psm1": "shell",
+    "pub": "certificate",
+    "py": "python",
+    "pyd": "library",
+    "pyi": "python",
+    "pyw": "python",
+    "pyx": "python",
+    "r": "r",
+    "rake": "ruby",
+    "rar": "archive",
+    "raw": "image",
+    "razor": "html",
+    "rb": "ruby",
+    "rc": "settings",
+    "reg": "settings",
+    "resx": "xml",
+    "rmd": "r",
+    "rom": "binary",
+    "rpm": "archive",
+    "rs": "rust",
+    "rss": "xml",
+    "rst": "markdown",
+    "rtf": "document",
+    "s": "asm",
+    "sass": "scss",
+    "sbt": "scala",
+    "scala": "scala",
+    "scr": "program",
+    "scss": "scss",
+    "sh": "shell",
+    "shtml": "html",
+    "sig": "certificate",
+    "sln": "build",
+    "slnx": "build",
+    "snap": "test",
+    "so": "library",
+    "spec.js": "test",
+    "spec.ts": "test",
+    "spec.tsx": "test",
+    "sql": "database",
+    "sqlite": "database",
+    "sqlite3": "database",
+    "srt": "video",
+    "sty": "tex",
+    "styl": "scss",
+    "svelte": "vue",
+    "svg": "image",
+    "svgz": "image",
+    "swift": "swift",
+    "sys": "library",
+    "tar": "archive",
+    "targets": "xml",
+    "test.js": "test",
+    "test.ts": "test",
+    "test.tsx": "test",
+    "tex": "tex",
+    "text": "text",
+    "tga": "image",
+    "tgz": "archive",
+    "thrift": "proto",
+    "tif": "image",
+    "tiff": "image",
+    "toml": "settings",
+    "tpp": "cpp",
+    "ts": "ts",
+    "tsv": "table",
+    "tsx": "tsx",
+    "ttc": "font",
+    "ttf": "font",
+    "txt": "text",
+    "url": "html",
+    "vb": "vb",
+    "vbs": "vb",
+    "vcxproj": "xml",
+    "vert": "shader",
+    "vsix": "archive",
+    "vtt": "video",
+    "vue": "vue",
+    "war": "archive",
+    "wasm": "wasm",
+    "wat": "wasm",
+    "wav": "audio",
+    "webloc": "html",
+    "webm": "video",
+    "webmanifest": "json",
+    "webp": "image",
+    "wgsl": "shader",
+    "whl": "archive",
+    "wma": "audio",
+    "wmf": "image",
+    "wmv": "video",
+    "woff": "font",
+    "woff2": "font",
+    "wps": "document",
+    "xaml": "xml",
+    "xcf": "image",
+    "xhtml": "html",
+    "xls": "table",
+    "xlsm": "table",
+    "xlsx": "table",
+    "xml": "xml",
+    "xsd": "xml",
+    "xsl": "xml",
+    "xslt": "xml",
+    "xz": "archive",
+    "yaml": "yaml",
+    "yml": "yaml",
+    "zig": "zig",
+    "zip": "archive",
+    "zon": "zig",
+    "zsh": "shell",
+    "zst": "archive"
+  },
+  "fileNames": {
+    ".babelrc": "settings",
+    ".bash_profile": "shell",
+    ".bashrc": "shell",
+    ".clang-format": "settings",
+    ".clang-tidy": "settings",
+    ".condarc": "settings",
+    ".dockerignore": "settings",
+    ".editorconfig": "settings",
+    ".env": "settings",
+    ".eslintrc": "settings",
+    ".gitattributes": "git",
+    ".gitconfig": "git",
+    ".gitignore": "git",
+    ".gitmodules": "git",
+    ".mailmap": "git",
+    ".npmignore": "settings",
+    ".npmrc": "settings",
+    ".prettierrc": "settings",
+    ".profile": "shell",
+    ".vscodeignore": "settings",
+    ".yarnrc": "settings",
+    ".zprofile": "shell",
+    ".zshrc": "shell",
+    "authorized_keys": "key",
+    "authors": "text",
+    "build.bazel": "build",
+    "build.gradle": "package",
+    "build.ninja": "build",
+    "bun.lock": "package",
+    "bun.lockb": "package",
+    "cargo.lock": "package",
+    "cargo.toml": "package",
+    "changelog": "text",
+    "cmakelists.txt": "build",
+    "compose.yaml": "docker",
+    "compose.yml": "docker",
+    "composer.json": "package",
+    "composer.lock": "package",
+    "config": "settings",
+    "containerfile": "docker",
+    "copying": "text",
+    "docker-compose.yaml": "docker",
+    "docker-compose.yml": "docker",
+    "dockerfile": "docker",
+    "gemfile": "ruby",
+    "gemfile.lock": "package",
+    "gnumakefile": "build",
+    "go.mod": "go",
+    "go.sum": "go",
+    "go.work": "go",
+    "id_ecdsa": "key",
+    "id_ed25519": "key",
+    "id_rsa": "key",
+    "justfile": "build",
+    "known_hosts": "key",
+    "licence": "text",
+    "license": "text",
+    "license.txt": "text",
+    "makefile": "build",
+    "meson.build": "build",
+    "notice": "text",
+    "package-lock.json": "package",
+    "package.json": "package",
+    "packages.config": "package",
+    "pnpm-lock.yaml": "package",
+    "poetry.lock": "package",
+    "pom.xml": "package",
+    "pyproject.toml": "package",
+    "rakefile": "ruby",
+    "readme": "text",
+    "requirements.txt": "package",
+    "uv.lock": "package",
+    "yarn.lock": "package"
+  },
+  "languageIds": {
+    "asm": "asm",
+    "aspnetcorerazor": "html",
+    "astro": "vue",
+    "bat": "batch",
+    "bibtex": "tex",
+    "c": "c",
+    "clojure": "clojure",
+    "cmake": "build",
+    "cpp": "cpp",
+    "csharp": "csharp",
+    "css": "css",
+    "csv": "table",
+    "dart": "dart",
+    "diff": "diff",
+    "dockercompose": "yaml",
+    "dockerfile": "docker",
+    "dotenv": "settings",
+    "elixir": "elixir",
+    "erlang": "elixir",
+    "fortran": "fortran",
+    "fsharp": "fsharp",
+    "git-commit": "git",
+    "git-rebase": "git",
+    "glsl": "shader",
+    "go": "go",
+    "graphql": "proto",
+    "groovy": "java",
+    "handlebars": "html",
+    "haskell": "haskell",
+    "hlsl": "shader",
+    "html": "html",
+    "ignore": "git",
+    "ini": "settings",
+    "java": "java",
+    "javascript": "js",
+    "javascriptreact": "jsx",
+    "json": "json",
+    "jsonc": "json",
+    "jsonl": "json",
+    "julia": "julia",
+    "jupyter": "notebook",
+    "kotlin": "kotlin",
+    "latex": "tex",
+    "less": "scss",
+    "log": "log",
+    "lua": "lua",
+    "makefile": "build",
+    "markdown": "markdown",
+    "objective-c": "objc",
+    "objective-cpp": "objc",
+    "ocaml": "ocaml",
+    "pascal": "pascal",
+    "perl": "perl",
+    "php": "php",
+    "plaintext": "text",
+    "postcss": "css",
+    "powershell": "shell",
+    "properties": "settings",
+    "proto3": "proto",
+    "python": "python",
+    "r": "r",
+    "razor": "html",
+    "restructuredtext": "markdown",
+    "ruby": "ruby",
+    "rust": "rust",
+    "sass": "scss",
+    "scala": "scala",
+    "scss": "scss",
+    "shaderlab": "shader",
+    "shellscript": "shell",
+    "sql": "database",
+    "stylus": "scss",
+    "svelte": "vue",
+    "swift": "swift",
+    "tex": "tex",
+    "toml": "settings",
+    "tsv": "table",
+    "typescript": "ts",
+    "typescriptreact": "tsx",
+    "vb": "vb",
+    "vue": "vue",
+    "wgsl": "shader",
+    "xml": "xml",
+    "xsl": "xml",
+    "yaml": "yaml",
+    "zig": "zig"
+  }
+}

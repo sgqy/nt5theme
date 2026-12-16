@@ -45,6 +45,20 @@
         "uiTheme": "hc-light",
         "path": "./themes/nt5-classic-color-theme.json"
       }
+    ],
+    "iconThemes": [
+      {
+        "id": "nt5-classic-files",
+        "label": "NT5 Classic",
+        "path": "./themes/nt5-classic-file-icon-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "nt5-classic-icons",
+        "label": "NT5 Classic",
+        "path": "./themes/nt5-classic-product-icon-theme.json"
+      }
     ]
   }
 }
