@@ -10,7 +10,7 @@ You need Node.js 24 or later.
 | `npm test` | Checks the types and runs the tests. |
 | `npm run preview` | Starts the installed VS Code with a separate profile and saves screenshots in `build/preview`. |
 | `npm run preview -- --flat` | Does the same with flat pane edges. |
-| `npm run package` | Makes the file `nt5theme-<version>.vsix`. |
+| `npm run package` | Makes the file `vscode-nt5theme-<version>.vsix`. |
 
 Make the package on Windows (x64). The package contains the Koffi module of the computer that makes it. The square window corners need the module for Windows (x64).
 

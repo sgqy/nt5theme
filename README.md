@@ -14,10 +14,10 @@ NT5 Classic gives VS Code the Windows Classic look of Windows 2000 and Windows X
 
 ## Install
 
-Install **NT5 Classic** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=sgqy.nt5theme), or run this command:
+Install **NT5 Classic** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=sgqy.vscode-nt5theme), or run this command:
 
 ```sh
-code --install-extension sgqy.nt5theme
+code --install-extension sgqy.vscode-nt5theme
 ```
 
 You need VS Code 1.149 or later.
