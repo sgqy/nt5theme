@@ -1,0 +1,86 @@
+# Makes a GitHub release when a version tag such as v1.0.1 is pushed.
+#
+# The extension is not on the Marketplace yet, so the job "publish" is off. It
+# runs only if the repository variable PUBLISH_TO_MARKETPLACE is "true". Before
+# you set the variable, add a Trusted Publishing policy to the publisher sgqy:
+# repository sgqy/nt5theme, workflow release.yml, no environment. If you rename
+# this file or add an environment, change the policy too.
+name: Release
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+permissions: {}
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  check-tag:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check that the tag matches package.json
+        run: |
+          version=$(node -p "require('./package.json').version")
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match version $version in package.json."
+            exit 1
+          fi
+
+  # Runs the CI tests and packages the .vsix file that the next jobs publish.
+  validate:
+    needs: check-tag
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+
+  publish:
+    needs: validate
+    if: vars.PUBLISH_TO_MARKETPLACE == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # Lets vsce exchange a GitHub OIDC token for a Marketplace credential.
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      # This job only needs vsce. Install scripts do not run in a job that can
+      # publish.
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@v8
+        with:
+          name: nt5theme
+      # --skip-duplicate lets you run the workflow again after a later job fails.
+      - name: Publish to the Visual Studio Marketplace
+        run: npx vsce publish --oidc --packagePath "nt5theme-${GITHUB_REF_NAME#v}.vsix" --skip-duplicate
+
+  github-release:
+    needs: [validate, publish]
+    # Also runs when "publish" is off, but not after it fails.
+    if: ${{ !cancelled() && needs.validate.result == 'success' && needs.publish.result != 'failure' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: nt5theme
+      - name: Attach the .vsix file to a GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" ./*.vsix --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" ./*.vsix --verify-tag --generate-notes --title "$GITHUB_REF_NAME"
+          fi

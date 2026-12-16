@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  # release.yml runs this workflow before it publishes.
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  validate:
+    # The package contains the Koffi module of the computer that builds it, and
+    # the extension needs the module for Windows (x64).
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run package
+      - uses: actions/upload-artifact@v7
+        with:
+          name: nt5theme
+          path: '*.vsix'
+          if-no-files-found: error

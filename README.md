@@ -87,6 +87,19 @@ File icons are sharp at a screen scale of 100%, 150% and 200%. At 125%, some ico
 
 To change an icon, read [assets/README.md](assets/README.md).
 
+### Releases
+
+1. Change `version` in `package.json` and `package-lock.json`. Add a section to `CHANGELOG.md`.
+2. Commit the change and push it to `main`.
+3. Push a tag `vX.Y.Z` that matches the version.
+
+The Release workflow then runs the tests, makes the VSIX file and attaches it to a GitHub release.
+
+The extension is not on the Visual Studio Marketplace yet. The job that publishes it there is off. To start it, do these steps:
+
+1. Add a Trusted Publishing policy to the publisher `sgqy`. Use the repository `sgqy/nt5theme`, the workflow `release.yml` and no environment.
+2. Set the repository variable `PUBLISH_TO_MARKETPLACE` to `true`.
+
 ## License
 
 NT5 Classic has the [MIT license](LICENSE). All icons are original drawings. The file [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) contains the licenses of other code in the VSIX file.
