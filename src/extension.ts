@@ -51,12 +51,16 @@ function isThemeActive(): boolean {
 }
 
 // ---- The settings ----
-async function applyClassicLook(context: vscode.ExtensionContext): Promise<void> {
-  const { changes, backup } = planSettings(
+function planClassicLook(context: vscode.ExtensionContext) {
+  return planSettings(
     userSettings,
     { ...THEME_SETTINGS, ...CLASSIC_SETTINGS },
     context.globalState.get<Backup>(BACKUP_KEY, {}),
   );
+}
+
+async function applyClassicLook(context: vscode.ExtensionContext): Promise<void> {
+  const { changes, backup } = planClassicLook(context);
   // The command itself shows that the user knows about the classic look.
   await context.globalState.update(OFFERED_KEY, true);
   // Save the old values first, so that they are safe if VS Code closes during the changes.
@@ -95,11 +99,14 @@ async function offerClassicLook(context: vscode.ExtensionContext): Promise<void>
   if (!isThemeActive() || context.globalState.get(OFFERED_KEY)) {
     return;
   }
+  const { changes } = planClassicLook(context);
+  if (changes.length === 0) {
+    return;
+  }
   await context.globalState.update(OFFERED_KEY, true);
   const apply = 'Apply';
-  const count = Object.keys(CLASSIC_SETTINGS).length + Object.keys(THEME_SETTINGS).length;
   const answer = await vscode.window.showInformationMessage(
-    `Do you also want the classic icons, square panels, menu bar and scroll bars? This changes up to ${count} user settings. "NT5 Classic: Restore the Previous Look" puts them back.`,
+    `Do you also want the classic icons, square panels, menu bar and scroll bars? This changes ${changes.length} user settings. "NT5 Classic: Restore the Previous Look" puts them back.`,
     apply,
     'No',
   );
