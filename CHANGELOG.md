@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- No changes to the extension. This is the first version that the release workflow publishes.
+
 ## 0.2.0
 
 - Added raised bars between the side bars, the editor and the panel.

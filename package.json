@@ -2,7 +2,7 @@
   "name": "vscode-nt5theme",
   "displayName": "NT5 Classic Theme",
   "description": "The Windows Classic look of Windows 2000 and XP for VS Code: colors, pixel-art icons, raised pane edges and square window corners.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "sgqy",
   "license": "MIT",
   "private": true,
