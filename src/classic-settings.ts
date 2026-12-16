@@ -1,6 +1,6 @@
 /**
- * The user settings that give the window its classic layout. All of them are documented
- * VS Code settings. A color theme cannot set them, so a command writes them (extension.ts).
+ * The user settings that give the window its classic layout. A color theme cannot set them, so a
+ * command writes them (extension.ts).
  */
 export const CLASSIC_SETTINGS: Readonly<Record<string, unknown>> = {
   // The modern layout shows the side bars as floating cards with round corners.
@@ -17,12 +17,17 @@ export const CLASSIC_SETTINGS: Readonly<Record<string, unknown>> = {
   'window.dialogStyle': 'custom',
   'window.commandCenter': false,
 
-  // Trees and scroll bars with the sizes of the common controls.
+  // Trees and scroll bars with the sizes of the common controls. The arrow buttons are options of
+  // the editor that VS Code reads but does not list, so this extension declares them.
   'workbench.tree.indent': 16,
   'workbench.tree.renderIndentGuides': 'always',
   'workbench.list.smoothScrolling': false,
-  'editor.scrollbar.verticalScrollbarSize': 16,
-  'editor.scrollbar.horizontalScrollbarSize': 16,
+  'editor.scrollbar.vertical': 'visible',
+  'editor.scrollbar.verticalScrollbarSize': 17,
+  'editor.scrollbar.horizontalScrollbarSize': 17,
+  'editor.scrollbar.verticalHasArrows': true,
+  'editor.scrollbar.horizontalHasArrows': true,
+  'editor.scrollbar.arrowSize': 17,
   'editor.roundedSelection': false,
   'editor.cursorBlinking': 'blink',
   'editor.cursorSmoothCaretAnimation': 'off',

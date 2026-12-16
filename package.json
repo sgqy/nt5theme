@@ -25,15 +25,34 @@
     "retro",
     "pixel art"
   ],
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.cjs",
   "scripts": {
     "check": "tsc --noEmit",
-    "preview": "node scripts/preview.mjs"
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "npm run check && node --test \"tests/*.test.ts\"",
+    "preview": "npm run build && node scripts/preview.mjs",
+    "vscode:prepublish": "npm run check && npm run build",
+    "package": "vsce package --no-dependencies"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
     "@types/vscode": "~1.146.0",
     "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
+    "koffi": "^3.5.0",
     "playwright-core": "^1.66.0",
     "typescript": "^7.0.2"
   },
@@ -59,6 +78,54 @@
         "label": "NT5 Classic",
         "path": "./themes/nt5-classic-product-icon-theme.json"
       }
-    ]
+    ],
+    "commands": [
+      {
+        "command": "nt5theme.applyClassicLook",
+        "title": "Apply the Classic Look",
+        "category": "NT5 Classic"
+      },
+      {
+        "command": "nt5theme.restorePreviousLook",
+        "title": "Restore the Previous Look",
+        "category": "NT5 Classic"
+      }
+    ],
+    "configuration": {
+      "title": "NT5 Classic",
+      "properties": {
+        "nt5theme.windowCorners": {
+          "type": "string",
+          "enum": [
+            "square",
+            "system"
+          ],
+          "enumDescriptions": [
+            "Square corners, as in Windows 2000.",
+            "The corners that Windows gives to each window."
+          ],
+          "default": "square",
+          "scope": "application",
+          "markdownDescription": "The corners of the VS Code windows while the NT5 Classic color theme is active. This has an effect only on Windows 11."
+        },
+        "editor.scrollbar.verticalHasArrows": {
+          "type": "boolean",
+          "default": false,
+          "description": "Shows arrow buttons at the ends of the vertical scroll bar. An option of the editor component that VS Code does not list. NT5 Classic declares it so that its command can set it."
+        },
+        "editor.scrollbar.horizontalHasArrows": {
+          "type": "boolean",
+          "default": false,
+          "description": "Shows arrow buttons at the ends of the horizontal scroll bar. An option of the editor component that VS Code does not list. NT5 Classic declares it so that its command can set it."
+        },
+        "editor.scrollbar.arrowSize": {
+          "type": "number",
+          "default": 11,
+          "minimum": 0,
+          "maximum": 1000,
+          "description": "The length of the arrow buttons of the scroll bars, in pixels. An option of the editor component that VS Code does not list. NT5 Classic declares it so that its command can set it."
+        }
+      }
+    }
   }
 }
