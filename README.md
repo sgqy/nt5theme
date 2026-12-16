@@ -14,12 +14,13 @@ NT5 Classic gives VS Code the Windows Classic look of Windows 2000 and Windows X
 
 ## Install
 
-You need VS Code 1.149 or later, and Node.js 24 or later to build the package.
+Install **NT5 Classic** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=sgqy.nt5theme), or run this command:
 
-1. Get a copy of this repository.
-2. Run `npm ci`.
-3. Run `npm run package`. This makes the file `nt5theme-<version>.vsix`. The square window corners work only if you make the package on Windows (x64).
-4. In VS Code, run the command **Extensions: Install from VSIX** and select the file.
+```sh
+code --install-extension sgqy.nt5theme
+```
+
+You need VS Code 1.149 or later.
 
 ## Use
 
@@ -76,29 +77,9 @@ VS Code uses NT5 Classic as a high contrast theme. Some extensions then show the
 
 File icons are sharp at a screen scale of 100%, 150% and 200%. At 125%, some icons are a little soft.
 
-## Development
+## Contributing
 
-| Command | Result |
-| --- | --- |
-| `npm ci` | Installs the tools. |
-| `npm test` | Checks the types and runs the tests. |
-| `npm run preview` | Starts the installed VS Code with a separate profile and saves screenshots in `build/preview`. |
-| `npm run package` | Makes the VSIX file. |
-
-To change an icon, read [assets/README.md](assets/README.md).
-
-### Releases
-
-1. Change `version` in `package.json` and `package-lock.json`. Add a section to `CHANGELOG.md`.
-2. Commit the change and push it to `main`.
-3. Push a tag `vX.Y.Z` that matches the version.
-
-The Release workflow then runs the tests, makes the VSIX file and attaches it to a GitHub release.
-
-The extension is not on the Visual Studio Marketplace yet. The job that publishes it there is off. To start it, do these steps:
-
-1. Add a Trusted Publishing policy to the publisher `sgqy`. Use the repository `sgqy/nt5theme`, the workflow `release.yml` and no environment.
-2. Set the repository variable `PUBLISH_TO_MARKETPLACE` to `true`.
+To build the extension, change an icon or make a release, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
