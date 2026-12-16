@@ -1,0 +1,11 @@
+**
+!dist/extension.cjs
+!dist/koffi.node
+!themes/*
+!media/icon.png
+!package.json
+!README.md
+!README.zh-CN.md
+!CHANGELOG.md
+!LICENSE
+!THIRD_PARTY_NOTICES.txt

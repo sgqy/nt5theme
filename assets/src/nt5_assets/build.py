@@ -1,7 +1,12 @@
-"""Writes the icon fonts and the two icon themes into ../themes: `uv run build-icons`."""
+"""Writes the icon fonts, the two icon themes and the icon of the extension.
+
+Usage: `uv run build-icons`
+"""
 
 import json
 from pathlib import Path
+
+from PIL import Image
 
 from .canvas import Canvas
 from .file_icons import FILE_ICONS, FILES
@@ -14,10 +19,12 @@ from .special_icons import (
     SCROLL_BUTTONS,
     SCROLL_SIZES,
     dialog_pictures,
+    extension_icon,
     scroll_pictures,
 )
 
-THEMES = Path(__file__).resolve().parents[3] / "themes"
+ROOT = Path(__file__).resolve().parents[3]
+THEMES = ROOT / "themes"
 
 # Pixels per em of the pictures. VS Code shows most icons at 16 px, compact ones at 12 px, some at
 # 14 px, and the activity bar at 24 px. Each size must be exact at a screen scale of 100, 125,
@@ -135,8 +142,16 @@ def build_file_icons():
     write_json("nt5-classic-file-icon-theme.json", theme)
 
 
+def build_extension_icon():
+    canvas = Canvas(32)
+    extension_icon(canvas)
+    image = canvas.image().resize((256, 256), Image.Resampling.NEAREST)
+    image.save(ROOT / "media" / "icon.png", optimize=True)
+
+
 def main():
     build_product_icons()
     build_file_icons()
+    build_extension_icon()
     for path in sorted(THEMES.iterdir()):
         print(f"{path.stat().st_size:>8}  {path.name}")

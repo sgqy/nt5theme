@@ -1,4 +1,4 @@
-"""Two groups of icons that need their own sizes: the scroll bar buttons and the dialog icons.
+"""Icons that need their own sizes: scroll bar buttons, dialog icons, the icon of the extension.
 
 A scroll bar button of VS Code is an 11 px character in the middle of a 17 px square. The pictures
 here are larger than the character, so that they fill the square with a raised button.
@@ -8,7 +8,8 @@ from PIL import Image
 
 from .canvas import Canvas
 from .font import Picture
-from .palette import BLACK, FACE, GRAY, WHITE, rgb
+from .palette import BLACK, BLUE, FACE, GRAY, GREEN, MAROON, STEEL, WHITE, rgb
+from .parts import gear, text_lines, window
 from .product_icons import ICONS
 
 # ---- Scroll bar buttons ----
@@ -61,3 +62,14 @@ def dialog_pictures(name):
         image = canvas.image().resize((size, size), Image.Resampling.NEAREST)
         pictures.append(Picture(image))
     return pictures
+
+
+# ---- The icon of the extension ----
+def extension_icon(c):
+    """A window with some lines of code, and a gear."""
+    window(c, 0, 1, 15, 14)
+    c.part(c.rect(12, 2, 14, 4), STEEL)
+    text_lines(c, 2, 7, 6, (10, 5), color=BLUE)
+    text_lines(c, 8, 13, (6, 12), color=MAROON)
+    text_lines(c, 3.5, 11, (8, 9), color=GREEN)
+    gear(c, 11.2, 11.2, 4.8)
